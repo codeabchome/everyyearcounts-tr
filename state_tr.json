@@ -221,17 +221,12 @@
   "il:nereli_bartin:yuksek",
   "il:memleket_edirne:yuksek",
   "il:nereli_isparta:yuksek",
-  "il:memleket_duzce:yuksek"
+  "il:memleket_duzce:yuksek",
+  "il:nereli_aksaray:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-09-22",
-   "id": "il:dusus_bebek_olum:yuksek",
-   "durum": "yayin",
-   "video": "SAsA9Hd3WDA"
-  },
   {
    "t": "2026-09-23",
    "id": "il:yabanci_nufus:yuksek",
@@ -1424,6 +1419,12 @@
    "id": "il:memleket_duzce:yuksek",
    "durum": "yayin",
    "video": "V8VzjQMaYlc"
+  },
+  {
+   "t": "2026-11-28",
+   "id": "il:nereli_aksaray:yuksek",
+   "durum": "yayin",
+   "video": "LjO8dULM3Mw"
   }
  ]
 }
