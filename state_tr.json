@@ -222,17 +222,12 @@
   "il:memleket_edirne:yuksek",
   "il:nereli_isparta:yuksek",
   "il:memleket_duzce:yuksek",
-  "il:nereli_aksaray:yuksek"
+  "il:nereli_aksaray:yuksek",
+  "il:memleket_yozgat:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-09-23",
-   "id": "il:yabanci_nufus:yuksek",
-   "durum": "yayin",
-   "video": "tENwvyF90q4"
-  },
   {
    "t": "2026-09-23",
    "id": "il:memleket_bursa:yuksek",
@@ -1425,6 +1420,12 @@
    "id": "il:nereli_aksaray:yuksek",
    "durum": "yayin",
    "video": "LjO8dULM3Mw"
+  },
+  {
+   "t": "2026-11-28",
+   "id": "il:memleket_yozgat:yuksek",
+   "durum": "yayin",
+   "video": "wL8IKyVzFp8"
   }
  ]
 }
