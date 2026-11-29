@@ -225,17 +225,12 @@
   "il:nereli_aksaray:yuksek",
   "il:memleket_yozgat:yuksek",
   "il:nereli_istanbul:yuksek",
-  "il:memleket_mus:yuksek"
+  "il:memleket_mus:yuksek",
+  "il:nereli_kutahya:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-09-24",
-   "id": "il:ilk_evlenme_kadin:yuksek",
-   "durum": "yayin",
-   "video": "brsDV9-cDmA"
-  },
   {
    "t": "2026-09-24",
    "id": "il:artis_otomobil_1000:yuksek",
@@ -1428,6 +1423,12 @@
    "id": "il:memleket_mus:yuksek",
    "durum": "yayin",
    "video": "0g6jrlBKx4w"
+  },
+  {
+   "t": "2026-11-29",
+   "id": "il:nereli_kutahya:yuksek",
+   "durum": "yayin",
+   "video": "-PZtp1Ovej0"
   }
  ]
 }
