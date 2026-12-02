@@ -231,17 +231,12 @@
   "il:nereli_ankara:yuksek",
   "il:memleket_kirklareli:yuksek",
   "il:nereli_edirne:yuksek",
-  "il:memleket_nigde:yuksek"
+  "il:memleket_nigde:yuksek",
+  "il:nereli_bilecik:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-09-26",
-   "id": "il:memleket_konya:yuksek",
-   "durum": "yayin",
-   "video": "0ALt9BjK_pc"
-  },
   {
    "t": "2026-09-26",
    "id": "il:dusus_dogurganlik:yuksek",
@@ -1434,6 +1429,12 @@
    "id": "il:memleket_nigde:yuksek",
    "durum": "yayin",
    "video": "6zuI9cPF-Wg"
+  },
+  {
+   "t": "2026-12-02",
+   "id": "il:nereli_bilecik:yuksek",
+   "durum": "yayin",
+   "video": "2-jE8e0sDpQ"
   }
  ]
 }
