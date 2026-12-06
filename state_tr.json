@@ -242,17 +242,12 @@
   "il:memleket_amasya:yuksek",
   "il:nereli_karaman:yuksek",
   "il:memleket_siirt:yuksek",
-  "il:nereli_burdur:yuksek"
+  "il:nereli_burdur:yuksek",
+  "il:memleket_bolu:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-09-29",
-   "id": "il:memleket_mersin:yuksek",
-   "durum": "yayin",
-   "video": "Z5dTdhkQ9Lo"
-  },
   {
    "t": "2026-09-30",
    "id": "il:gsyh_tarim_payi:yuksek",
@@ -1445,6 +1440,12 @@
    "id": "il:nereli_burdur:yuksek",
    "durum": "yayin",
    "video": "gYLV1Y_wXSA"
+  },
+  {
+   "t": "2026-12-06",
+   "id": "il:memleket_bolu:yuksek",
+   "durum": "yayin",
+   "video": "0IKFG5RQhVc"
   }
  ]
 }
