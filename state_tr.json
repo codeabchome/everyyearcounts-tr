@@ -245,17 +245,12 @@
   "il:nereli_burdur:yuksek",
   "il:memleket_bolu:yuksek",
   "il:nereli_sakarya:yuksek",
-  "il:memleket_nevsehir:yuksek"
+  "il:memleket_nevsehir:yuksek",
+  "il:nereli_sirnak:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-09-30",
-   "id": "il:akraba_evlilik:dusuk",
-   "durum": "yayin",
-   "video": "WZW6HbJEDTQ"
-  },
   {
    "t": "2026-10-01",
    "id": "il:goc_veren:yuksek",
@@ -1448,6 +1443,12 @@
    "id": "il:memleket_nevsehir:yuksek",
    "durum": "yayin",
    "video": "ZZEBNUm81LU"
+  },
+  {
+   "t": "2026-12-07",
+   "id": "il:nereli_sirnak:yuksek",
+   "durum": "yayin",
+   "video": "JunrrTg_RTM"
   }
  ]
 }
