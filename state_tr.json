@@ -249,17 +249,12 @@
   "il:nereli_sirnak:yuksek",
   "il:memleket_yalova:yuksek",
   "il:nereli_aydin:yuksek",
-  "il:memleket_kirikkale:yuksek"
+  "il:memleket_kirikkale:yuksek",
+  "il:nereli_bursa:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-10-02",
-   "id": "il:cocuk_orani:yuksek",
-   "durum": "yayin",
-   "video": "RZMtwBl4IZM"
-  },
   {
    "t": "2026-10-02",
    "id": "il:memleket_diyarbakir:yuksek",
@@ -1452,6 +1447,12 @@
    "id": "il:memleket_kirikkale:yuksek",
    "durum": "yayin",
    "video": "sY6I6Njxzvw"
+  },
+  {
+   "t": "2026-12-09",
+   "id": "il:nereli_bursa:yuksek",
+   "durum": "yayin",
+   "video": "guBVF2aReqg"
   }
  ]
 }
