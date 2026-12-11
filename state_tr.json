@@ -255,17 +255,12 @@
   "il:nereli_canakkale:yuksek",
   "il:memleket_hakkari:yuksek",
   "il:nereli_izmir:yuksek",
-  "il:memleket_burdur:yuksek"
+  "il:memleket_burdur:yuksek",
+  "il:nereli_tekirdag:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-10-04",
-   "id": "il:motosiklet:yuksek",
-   "durum": "yayin",
-   "video": "SnLUo2ZsERw"
-  },
   {
    "t": "2026-10-04",
    "id": "il:yatak_10bin:yuksek",
@@ -1458,6 +1453,12 @@
    "id": "il:memleket_burdur:yuksek",
    "durum": "yayin",
    "video": "qLvjMSNWUAE"
+  },
+  {
+   "t": "2026-12-11",
+   "id": "il:nereli_tekirdag:yuksek",
+   "durum": "yayin",
+   "video": "To4QasyEseo"
   }
  ]
 }
