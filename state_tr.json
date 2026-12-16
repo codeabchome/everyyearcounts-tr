@@ -271,17 +271,12 @@
   "il:nereli_kocaeli:yuksek",
   "il:memleket_sinop:yuksek",
   "il:nereli_antalya:yuksek",
-  "il:memleket_bartin:yuksek"
+  "il:memleket_bartin:yuksek",
+  "il:nereli_mugla:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-10-09",
-   "id": "il:goc_konut:yuksek",
-   "durum": "yayin",
-   "video": "vs7H5XpOspQ"
-  },
   {
    "t": "2026-10-09",
    "id": "il:kamyon:yuksek",
@@ -1475,6 +1470,12 @@
    "id": "il:memleket_bartin:yuksek",
    "durum": "yayin",
    "video": "dPtINmjo5v4"
+  },
+  {
+   "t": "2026-12-16",
+   "id": "il:nereli_mugla:yuksek",
+   "durum": "yayin",
+   "video": "PEq2i7-MGcM"
   }
  ]
 }
