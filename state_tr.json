@@ -275,17 +275,12 @@
   "il:nereli_mugla:yuksek",
   "il:memleket_igdir:yuksek",
   "il:memleket_cankiri:yuksek",
-  "il:memleket_artvin:yuksek"
+  "il:memleket_artvin:yuksek",
+  "il:memleket_kilis:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-10-10",
-   "id": "il:memleket_kayseri:yuksek",
-   "durum": "yayin",
-   "video": "ewr25wD8qTw"
-  },
   {
    "t": "2026-10-11",
    "id": "il:nereli_ardahan:yuksek",
@@ -1479,6 +1474,12 @@
    "id": "il:memleket_artvin:yuksek",
    "durum": "yayin",
    "video": "HkWTgKoqPXc"
+  },
+  {
+   "t": "2026-12-17",
+   "id": "il:memleket_kilis:yuksek",
+   "durum": "yayin",
+   "video": "qXnKO4p_Xek"
   }
  ]
 }
