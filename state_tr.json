@@ -278,17 +278,12 @@
   "il:memleket_artvin:yuksek",
   "il:memleket_kilis:yuksek",
   "il:memleket_gumushane:yuksek",
-  "il:memleket_ardahan:yuksek"
+  "il:memleket_ardahan:yuksek",
+  "il:memleket_tunceli:yuksek"
  ],
  "hatali": {},
  "tur": 0,
  "log": [
-  {
-   "t": "2026-10-11",
-   "id": "il:goc_evlilik:yuksek",
-   "durum": "yayin",
-   "video": "WEWL4S_zYYw"
-  },
   {
    "t": "2026-10-12",
    "id": "il:otomobil:yuksek",
@@ -1482,6 +1477,12 @@
    "id": "il:memleket_ardahan:yuksek",
    "durum": "yayin",
    "video": "rBIX3ggpABI"
+  },
+  {
+   "t": "2026-12-18",
+   "id": "il:memleket_tunceli:yuksek",
+   "durum": "yayin",
+   "video": "BNdFXHJDBI4"
   }
  ]
 }
