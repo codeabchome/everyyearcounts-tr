@@ -280,23 +280,14 @@
   "il:memleket_gumushane:yuksek",
   "il:memleket_ardahan:yuksek",
   "il:memleket_tunceli:yuksek",
-  "il:memleket_bayburt:yuksek"
+  "il:memleket_bayburt:yuksek",
+  "owid:barley-production:islamic:top"
  ],
- "hatali": {},
+ "hatali": {
+  "wb:FP.CPI.TOTL.ZG:eu_plus_tr:top": 1
+ },
  "tur": 0,
  "log": [
-  {
-   "t": "2026-10-12",
-   "id": "il:hemsire_10bin:yuksek",
-   "durum": "yayin",
-   "video": "6Rc3nDoavec"
-  },
-  {
-   "t": "2026-10-12",
-   "id": "il:nufus_yogunlugu:dusuk",
-   "durum": "yayin",
-   "video": "jSEYGdG4FU0"
-  },
   {
    "t": "2026-10-13",
    "id": "il:memleket_samsun:yuksek",
@@ -1484,6 +1475,17 @@
    "id": "il:memleket_bayburt:yuksek",
    "durum": "yayin",
    "video": "q9xKxTaxv-I"
+  },
+  {
+   "t": "2026-12-19",
+   "id": "wb:FP.CPI.TOTL.ZG:eu_plus_tr:top",
+   "durum": "hata"
+  },
+  {
+   "t": "2026-12-19",
+   "id": "owid:barley-production:islamic:top",
+   "durum": "yayin",
+   "video": "1egsR-CLpOY"
   }
  ]
 }
