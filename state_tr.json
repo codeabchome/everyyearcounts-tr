@@ -281,37 +281,16 @@
   "il:memleket_ardahan:yuksek",
   "il:memleket_tunceli:yuksek",
   "il:memleket_bayburt:yuksek",
-  "owid:barley-production:islamic:top"
+  "owid:barley-production:islamic:top",
+  "wb:SP.DYN.TFRT.IN:black_sea:top"
  ],
  "hatali": {
-  "wb:FP.CPI.TOTL.ZG:eu_plus_tr:top": 1
+  "wb:FP.CPI.TOTL.ZG:eu_plus_tr:top": 2,
+  "wb:SP.POP.GROW:balkans:top": 1,
+  "wb:SP.DYN.CBRT.IN:europe:top": 1
  },
  "tur": 0,
  "log": [
-  {
-   "t": "2026-10-13",
-   "id": "il:memleket_samsun:yuksek",
-   "durum": "yayin",
-   "video": "GlXgAnh0la8"
-  },
-  {
-   "t": "2026-10-13",
-   "id": "il:nereli_giresun:yuksek",
-   "durum": "yayin",
-   "video": "tWYORFWSWQc"
-  },
-  {
-   "t": "2026-10-13",
-   "id": "il:dogum_hizi:yuksek",
-   "durum": "yayin",
-   "video": "vDY9XhBLusw"
-  },
-  {
-   "t": "2026-10-14",
-   "id": "il:goc_tayin:yuksek",
-   "durum": "yayin",
-   "video": "o5_sbGMP2qg"
-  },
   {
    "t": "2026-10-14",
    "id": "il:oranartis_otomobil:yuksek",
@@ -1486,6 +1465,27 @@
    "id": "owid:barley-production:islamic:top",
    "durum": "yayin",
    "video": "1egsR-CLpOY"
+  },
+  {
+   "t": "2026-12-19",
+   "id": "wb:FP.CPI.TOTL.ZG:eu_plus_tr:top",
+   "durum": "hata"
+  },
+  {
+   "t": "2026-12-19",
+   "id": "wb:SP.POP.GROW:balkans:top",
+   "durum": "hata"
+  },
+  {
+   "t": "2026-12-19",
+   "id": "wb:SP.DYN.CBRT.IN:europe:top",
+   "durum": "hata"
+  },
+  {
+   "t": "2026-12-19",
+   "id": "wb:SP.DYN.TFRT.IN:black_sea:top",
+   "durum": "yayin",
+   "video": "OKH6tkr36mo"
   }
  ]
 }
